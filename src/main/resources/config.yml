@@ -1,0 +1,5 @@
+# Upload black.png at https://mineskin.org, then paste the two long strings here
+# and restart the server. Keep the quotes.
+skin:
+  value: ""
+  signature: ""
